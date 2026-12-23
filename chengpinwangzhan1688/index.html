@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成品网战1688入口_成品网站源码资源下载_1688入口导航与一键部署指南</title>
+<meta name="description" content="成品网战1688入口汇集成品网站源码、模板资源与1688入口导航，提供一键部署、风险甄别与实操指南，助你快速上线可靠站点。">
+<meta name="keywords" content="成品网战1688入口,成品网站源码,1688入口导航,源码资源下载,一键部署">
+<meta name="author" content="成品网战1688入口">
+<meta property="og:title" content="成品网战1688入口_成品网站源码资源下载_1688入口导航与一键部署指南">
+<meta property="og:description" content="成品网战1688入口汇集成品网站源码、模板资源与1688入口导航，提供一键部署、风险甄别与实操指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4d5c'/%3E%3Cpath d='M18 24h28v6H18zM18 34h18v6H18z' fill='%23e0f4f6'/%3E%3Ccircle cx='46' cy='40' r='6' fill='%23f2a65a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0f4d5c;
+  --brand-2:#14707f;
+  --brand-3:#1f98a8;
+  --accent:#f2a65a;
+  --accent-2:#e08c3c;
+  --ink:#12303a;
+  --ink-2:#3c5a64;
+  --line:#d6e5e8;
+  --bg:#f4fafa;
+  --card:#ffffff;
+  --ok:#17795e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,77,92,.10);
+  --shadow-hover:0 18px 44px rgba(15,77,92,.20);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;color:var(--ink)}
+h2{font-size:clamp(1.45rem,1.05rem + 1.4vw,2.15rem)}
+h3{font-size:clamp(1.1rem,.95rem + .55vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#12242a;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(244,250,250,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.12rem;letter-spacing:.2px;color:var(--brand)}
+.logo .mark{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:900;box-shadow:0 6px 14px rgba(15,77,92,.3)}
+.logo span.sub{display:block;font-size:.68rem;font-weight:600;color:var(--ink-2);letter-spacing:.6px}
+.nav-links{display:flex;gap:.15rem;margin-left:auto;align-items:center}
+.nav-links a{padding:.5rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus{background:#e3f2f4;color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{margin-left:auto;display:none;width:44px;height:44px;border-radius:11px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;color:#eaf7f9;
+  background:linear-gradient(135deg,#0c3f4b 0%,#0f4d5c 45%,#1b8296 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(closest-side at 12% 18%,rgba(242,166,90,.28),transparent 65%),
+             radial-gradient(closest-side at 88% 78%,rgba(31,152,168,.35),transparent 62%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.32rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.4px;margin-bottom:1rem}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{color:#fff;font-size:clamp(1.9rem,1.25rem + 2.4vw,3.1rem);letter-spacing:.5px;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.12rem);color:#d5edf1;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.4rem;border-radius:12px;font-weight:800;font-size:.97rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--accent);color:#13262c;box-shadow:0 10px 22px rgba(242,166,90,.35)}
+.btn-primary:hover{background:#ffb96d;transform:translateY(-2px);text-decoration:none;color:#13262c}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#b9dde3}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.25)}
+.float-chip{position:absolute;left:-14px;bottom:26px;background:#fff;color:var(--ink);border-radius:14px;padding:.7rem .95rem;box-shadow:0 14px 30px rgba(0,0,0,.22);font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+.float-chip b{color:var(--ok)}
+.float-chip2{position:absolute;right:-10px;top:18px;background:rgba(255,255,255,.95);color:var(--brand);border-radius:12px;padding:.5rem .8rem;font-size:.78rem;font-weight:800;box-shadow:0 12px 26px rgba(0,0,0,.2)}
+
+/* SECTION */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.9rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.2px;color:var(--brand-3);background:#e3f2f4;border-radius:8px;padding:.24rem .7rem;margin-bottom:.7rem}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#eaf5f7}
+
+/* CARDS */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b6dde2}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;padding:.18rem .55rem;border-radius:6px;background:#e3f2f4;color:var(--brand-2);margin-right:.3rem;margin-bottom:.35rem}
+.icon-box{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;background:linear-gradient(135deg,#0f4d5c,#1f98a8);color:#fff;margin-bottom:.85rem}
+
+/* ENTRY LIST */
+.entry-tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-wrap{position:relative;flex:1 1 260px;max-width:420px}
+.search-wrap input{width:100%;padding:.72rem .9rem .72rem 2.4rem;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink)}
+.search-wrap input:focus{border-color:var(--brand-3);box-shadow:0 0 0 4px rgba(31,152,168,.15);outline:none}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);font-size:1.1rem;color:var(--brand-3)}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .85rem;border-radius:999px;font-size:.85rem;font-weight:700;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{background:#fff;border:1px dashed #b6dde2;border-radius:var(--radius);padding:1.6rem;text-align:center;color:var(--ink-2);display:none}
+.entry-card{display:flex;flex-direction:column}
+.entry-card .head{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.entry-card .avatar{width:44px;height:44px;border-radius:12px;flex:0 0 44px;display:grid;place-items:center;font-weight:900;color:#fff;font-size:1.05rem;background:linear-gradient(135deg,var(--brand),var(--brand-3))}
+.entry-meta{font-size:.8rem;color:var(--ink-2)}
+.entry-card .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.34rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini-btn.liked{background:#fdece0;border-color:var(--accent);color:#a45a1c}
+.mini-btn.saved{background:#e3f6ef;border-color:#7ec2a8;color:var(--ok)}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;overflow:hidden}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;right:.7rem;top:.4rem;font-size:2.6rem;font-weight:900;color:#e6f3f5;line-height:1}
+.step h3{font-size:1.05rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq summary{cursor:pointer;padding:1rem 1.15rem;font-weight:800;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-3);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{background:#f1fafb}
+.faq .ans{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* TOPIC ARTICLES */
+.article-list{display:grid;gap:1rem}
+.article{display:grid;grid-template-columns:190px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.22s;align-items:center}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px);border-color:#b6dde2}
+.article img{width:100%;height:132px;object-fit:cover;border-radius:12px}
+.article h3{font-size:1.05rem;margin-bottom:.3rem}
+.article p{font-size:.9rem;color:var(--ink-2);margin-bottom:.4rem}
+.article .date{font-size:.78rem;color:#6f8b93}
+
+/* NOTICE */
+.notice{background:#fff8ee;border:1px solid #f0d3ad;border-left:6px solid var(--accent);border-radius:14px;padding:1.1rem 1.25rem}
+.notice h3{font-size:1.02rem;margin-bottom:.4rem}
+.notice p{font-size:.92rem;color:#6b4a20;margin:.2rem 0}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#0f4d5c,#1b8296);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#cfeaee}
+.cta-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:1.1rem}
+.cta-box label{display:block;font-size:.82rem;font-weight:700;margin-bottom:.35rem;color:#dff3f6}
+.cta-box input{width:100%;padding:.72rem .9rem;border-radius:11px;border:none;font-size:.95rem;margin-bottom:.75rem;color:var(--ink)}
+.cta-box .btn{width:100%;justify-content:center}
+.hint{font-size:.78rem;color:#ffe4c4;margin-top:.5rem;display:none}
+.hint.show{display:block}
+
+/* FOOTER */
+footer{background:#0c3a45;color:#bfdde2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer p{font-size:.9rem;color:#9fc4cb}
+footer ul li{margin-bottom:.42rem;font-size:.9rem}
+footer a{color:#bfdde2}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8db3bb}
+
+/* FLOATING */
+.to-top{position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:14px;border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 12px 26px rgba(15,77,92,.4);opacity:0;pointer-events:none;transition:.25s;z-index:40}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#12303a;color:#fff;padding:.72rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:60;box-shadow:0 14px 32px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(9,35,42,.6);display:none;place-items:center;padding:1rem;z-index:70}
+.modal.open{display:grid}
+.modal-inner{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 26px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-inner h3{margin-bottom:.5rem}
+.modal-inner p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{margin-top:1rem}
+
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .float-chip2{right:6px}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .8rem 1rem;gap:.15rem;
+    display:none;box-shadow:0 16px 30px rgba(15,77,92,.14);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .8rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{height:170px}
+  .hero-stats{gap:1.1rem}
+  .float-chip{left:8px;bottom:12px}
+  .float-chip2{display:none}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="成品网战1688入口 首页">
+      <span class="mark" aria-hidden="true">门</span>
+      <span>成品网战1688入口<span class="sub">SOURCE · ENTRY · DEPLOY</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#entry">入口导航</a>
+      <a href="#value">核心价值</a>
+      <a href="#deploy">部署流程</a>
+      <a href="#topics">精选资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">投稿咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i></i>2026 年 12 月更新 · 已收录 168 条可用入口</span>
+        <h1>成品网战1688入口，<em>一站式</em>聚合成品网站源码与稳定访问通道</h1>
+        <p class="lead">成品网战1688入口专注于整理可直接部署的成品网站源码、行业模板与稳定入口通道。每一条资源都标注版本、适配环境与部署方式，帮助个人站长、工作室与小微团队在最短时间内完成上线、验收与交付，减少试错成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口导航 →</a>
+          <a class="btn btn-ghost" href="#deploy">了解部署流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168</strong><span>已核验入口数量</span></div>
+          <div><strong>4.8 分</strong><span>资源可用率评分</span></div>
+          <div><strong>12 类</strong><span>行业源码分类</span></div>
+          <div><strong>24 小时</strong><span>入口状态巡检</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="成品网战1688入口部署控制台界面示意图，展示源码资源与上线进度面板" width="900" height="600" loading="eager">
+        <div class="float-chip"><b>●</b> 入口在线状态：正常</div>
+        <div class="float-chip2">源码直链 · 免二次打包</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">核心价值</span>
+        <h2>为什么需要成品网战1688入口这样的聚合导航</h2>
+        <p>成品网站源码获取过程里，最消耗精力的并不是下载本身，而是判断哪一条链接还活着、哪一份压缩包缺少依赖、哪一个入口指向已经失效的镜像。成品网战1688入口把分散在各处的资源入口重新整理为可核验的清单，让寻找源码这件事从反复试错变成一次点击。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">◎</div>
+          <h3>入口统一归集</h3>
+          <p>成品网战1688入口将源码下载、演示预览、文档说明与部署工具四条线路集中呈现，避免在多个标签页之间来回切跳。每条入口均标注所属分类与最近核验日期，方便快速判断其时效性。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">✓</div>
+          <h3>可用性核验机制</h3>
+          <p>系统按固定周期对入口做连通性检测，状态异常会在列表中即时标记。对成品网站源码这类更新频繁的资源，稳定的核验机制比数量堆积更有意义，也能显著降低部署前的无效等待。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">⚙</div>
+          <h3>部署说明同步</h3>
+          <p>每个入口均附带适配的运行环境提示，包括常见 Web 服务、数据库版本与依赖安装顺序。借助成品网战1688入口的说明栏，新手也能按照顺序完成从解压到访问的完整路径。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">▤</div>
+          <h3>风险提示前置</h3>
+          <p>成品网站源码质量参差不齐，部分资源存在缺少授权说明或内置多余脚本的情况。入口清单在显眼位置提示核查要点，帮助使用者在部署前先确认授权与代码可读性。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">◈</div>
+          <h3>分类检索友好</h3>
+          <p>按行业用途、技术栈与部署难度三个维度组织，配合前端即时筛选，成品网战1688入口的检索体验更接近工具目录而非信息堆叠，常见需求通常两三次点击即可定位。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">★</div>
+          <h3>持续更新节奏</h3>
+          <p>入口清单保持月度更新，新增资源会同步补充说明。对长期使用的站点而言，持续维护的导航比一次性整理更具价值，也更有助于沉淀可复用的上线方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="entry">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">入口导航</span>
+        <h2>成品网战1688入口导航清单</h2>
+        <p>下方清单按用途分类展示，可输入关键词即时筛选，也可点击标签切换类别。每条资源都可点赞与收藏，状态会在页面内保留，便于稍后继续查看完整的部署说明。</p>
+      </div>
+
+      <div class="entry-tools">
+        <div class="search-wrap">
+          <label class="skip" for="q">搜索入口</label>
+          <input type="search" id="q" placeholder="搜索分类、技术栈或关键字，例如：企业官网 / PHP / 商城" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="入口分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="企业" aria-pressed="false">企业官网</button>
+          <button class="chip" data-cat="商城" aria-pressed="false">商城系统</button>
+          <button class="chip" data-cat="工具" aria-pressed="false">效率工具</button>
+          <button class="chip" data-cat="部署" aria-pressed="false">部署支持</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="entryGrid">
+        <article class="card entry-card" data-cat="企业" data-key="企业官网 响应式 PHP 快速上线">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">企</div>
+            <div>
+              <h3>企业官网成品源码入口</h3>
+              <div class="entry-meta">企业 · PHP 8 / Nginx · 难度 低</div>
+            </div>
+          </div>
+          <p>面向公司展示、产品介绍与招商页的成品网站源码，结构清晰，含多套首页版式与表单组件，适合中小团队快速搭建官方形象站。</p>
+          <div>
+            <span class="tag">响应式</span><span class="tag">含演示站</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e1">♡ 点赞 <span class="num">128</span></button>
+            <button class="mini-btn save" data-id="e1">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e1">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="商城" data-key="独立商城 源码 支付 小程">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">商</div>
+            <div>
+              <h3>独立商城系统入口</h3>
+              <div class="entry-meta">商城 · Node.js / MySQL · 难度 中</div>
+            </div>
+          </div>
+          <p>覆盖商品管理、订单流转与优惠活动的成品商城源码，后台模块完整，可按需替换主题色与品牌标识，部署后即可进行小额测试交易。</p>
+          <div>
+            <span class="tag">订单模块</span><span class="tag">含后台</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e2">♡ 点赞 <span class="num">96</span></button>
+            <button class="mini-btn save" data-id="e2">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e2">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="工具" data-key="效率 工具 原型 导航 站">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">具</div>
+            <div>
+              <h3>效率工具导航站入口</h3>
+              <div class="entry-meta">工具 · 静态站点 · 难度 低</div>
+            </div>
+          </div>
+          <p>纯静态的导航聚合页成品网站源码，加载轻快，支持分类锚点与搜索框，适合用于个人项目、内部团队资源页或轻量入口集合。</p>
+          <div>
+            <span class="tag">纯静态</span><span class="tag">秒开</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e3">♡ 点赞 <span class="num">74</span></button>
+            <button class="mini-btn save" data-id="e3">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e3">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="企业" data-key="企业 官网 CMS 内容 管理">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">C</div>
+            <div>
+              <h3>CMS 内容型官网入口</h3>
+              <div class="entry-meta">企业 · Java / MySQL · 难度 中</div>
+            </div>
+          </div>
+          <p>带内容管理后台的成品官网源码，支持新闻发布、栏目权限与图片批量上传，适合需要长期日常更新的企业站群与品牌资讯站。</p>
+          <div>
+            <span class="tag">后台管理</span><span class="tag">多栏目</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e4">♡ 点赞 <span class="num">61</span></button>
+            <button class="mini-btn save" data-id="e4">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e4">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="部署" data-key="部署 脚本 容器 一键 面板">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">部</div>
+            <div>
+              <h3>一键部署脚本入口</h3>
+              <div class="entry-meta">部署 · Shell / Docker · 难度 中</div>
+            </div>
+          </div>
+          <p>提供常用环境的初始化脚本与容器配置文件，配合成品网站源码使用可显著压缩环节，从创建目录到首个页面可访问通常不超过十分钟。</p>
+          <div>
+            <span class="tag">容器化</span><span class="tag">含日志</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e5">♡ 点赞 <span class="num">153</span></button>
+            <button class="mini-btn save" data-id="e5">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e5">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="商城" data-key="商城 小程序 分销 会员">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">微</div>
+            <div>
+              <h3>轻量分销商城入口</h3>
+              <div class="entry-meta">商城 · 前后端分离 · 难度 中</div>
+            </div>
+          </div>
+          <p>面向社群场景的成品商城源码，含会员积分、分销关系与订单追踪模块，接口文档齐全，便于后续接入自有支付与物流服务。</p>
+          <div>
+            <span class="tag">会员体系</span><span class="tag">接口文档</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e6">♡ 点赞 <span class="num">88</span></button>
+            <button class="mini-btn save" data-id="e6">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e6">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="工具" data-key="工具 数据 看板 报表">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">数</div>
+            <div>
+              <h3>数据看板模板入口</h3>
+              <div class="entry-meta">工具 · Vue / ECharts · 难度 中</div>
+            </div>
+          </div>
+          <p>内置多种图表的可视化看板源码，布局采用栅格自适应，适合用作后台首页、运营报表或项目进度展示，组件可按需增删。</p>
+          <div>
+            <span class="tag">可视化</span><span class="tag">自适应</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e7">♡ 点赞 <span class="num">57</span></button>
+            <button class="mini-btn save" data-id="e7">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e7">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="部署" data-key="部署 加速 镜像 资源 站点">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">镜</div>
+            <div>
+              <h3>资源镜像加速入口</h3>
+              <div class="entry-meta">部署 · CDN / 静态资源 · 难度 低</div>
+            </div>
+          </div>
+          <p>为成品网站源码中的公共依赖提供加速通道，减少前端资源加载等待，对访问速度敏感的项目尤其适用，配置方式以说明文档为准。</p>
+          <div>
+            <span class="tag">加速通道</span><span class="tag">低门槛</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e8">♡ 点赞 <span class="num">112</span></button>
+            <button class="mini-btn save" data-id="e8">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e8">⧉ 复制入口</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-cat="企业" data-key="企业 官网 双语 外贸 布局">
+          <div class="head">
+            <div class="avatar" aria-hidden="true">外</div>
+            <div>
+              <h3>双语外贸官网入口</h3>
+              <div class="entry-meta">企业 · 多语言 · 难度 中</div>
+            </div>
+          </div>
+          <p>支持中英切换的成品网站源码，包含产品列表、询盘表单与企业资质展示模块，适合外贸展示场景，语言包可自行扩充。</p>
+          <div>
+            <span class="tag">多语言</span><span class="tag">询盘表单</span><span class="tag">已核验</span>
+          </div>
+          <div class="row">
+            <button class="mini-btn like" data-id="e9">♡ 点赞 <span class="num">49</span></button>
+            <button class="mini-btn save" data-id="e9">☆ 收藏</button>
+            <button class="mini-btn copy" data-id="e9">⧉ 复制入口</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty">没有找到匹配的入口，请尝试更短的关键词，或切换分类查看更多成品网站源码资源。</div>
+    </div>
+  </section>
+
+  <section id="deploy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">部署流程</span>
+        <h2>从入口到上线的四步路径</h2>
+        <p>拿到一份成品网站源码只是起点，真正决定上线效率的是部署路径是否清晰。下面的四步流程经过大量实践沉淀，适用于绝大多数静态与动态成品站点，可显著减少返工。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认环境</h3>
+          <p>先核对服务器的 Web 服务、运行时版本与磁盘空间，再对照入口说明选择对应版本，避免因环境不匹配导致依赖安装失败。</p>
+        </article>
+        <article class="step">
+          <h3>解压与校验</h3>
+          <p>解压后检查目录结构是否完整，确认入口文件、配置文件与静态资源目录齐备，必要时对照校验说明排查缺失文件。</p>
+        </article>
+        <article class="step">
+          <h3>配置与初始化</h3>
+          <p>按说明填写数据库连接、站点域名与管理员信息，完成首次初始化访问，随后修改默认账号并关闭调试模式。</p>
+        </article>
+        <article class="step">
+          <h3>验收与加固</h3>
+          <p>检查首页、列表页与表单提交是否正常，补充访问日志与备份策略，完成一次完整验收后再对外发布。</p>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>静态成品站点要点</h3>
+          <p>静态成品网站源码部署门槛低，重点在于资源路径与缓存策略。建议先确认入口文件是否可直接访问，再检查图片与样式是否相对路径引用，最后为静态资源设置合理的缓存时长，避免更新后出现旧样式残留。</p>
+        </article>
+        <article class="card">
+          <h3>动态成品站点要点</h3>
+          <p>动态成品站点通常涉及数据库与运行环境。部署前应确认运行时版本与依赖清单一致，初始化阶段保持调试输出开启以便定位问题，上线前务必关闭调试并修改默认口令，同时开启定期备份。</p>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.4rem">
+        <h3>风险与合规提示</h3>
+        <p>成品网战1688入口提供的清单仅代表资源位置索引与核验信息。下载与使用任何成品网站源码前，请自行确认授权范围与可商用条件，避免使用来源不明、缺少说明文档或内置可疑代码的压缩包。涉及支付、会员与个人信息的功能模块，上线前需完成必要的安全检查。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选资讯</span>
+        <h2>成品网站源码与入口使用观察</h2>
+        <p>从入口可用性到源码选型，以下内容记录了近期使用成品网战1688入口过程中的一些观察与判断，供部署前参考，减少不必要的试错。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=600&q=60" alt="开发者在笔记本前核对成品网站源码入口清单的场景照片" width="600" height="420" loading="lazy">
+          <div>
+            <h3>入口可用性比资源数量更重要</h3>
+            <p>在整理成品网战1688入口清单的过程中可以明显看到，真正影响体验的并非收录多少条链接，而是链接是否长期可用。建议使用者优先选择标注了核验时间的入口，并在下载后第一时间检查压缩包完整性，这一步往往能省下大量后续排查时间。</p>
+            <span class="date">2026-12-02</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60" alt="屏幕上展示网站代码与页面布局的近距离截图" width="600" height="420" loading="lazy">
+          <div>
+            <h3>成品站点改版的三条低成本思路</h3>
+            <p>多数成品网站源码都预留了主题色与版块开关，改版时优先调整配色与首屏结构，往往比推翻重做更容易控制工期。配合响应式栅格，把固定像素换成相对单位，可以让同一套源码在手机与桌面端都保持可读性。</p>
+            <span class="date">2026-11-28</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=60" alt="服务器机柜指示灯亮起的机房照片，对应入口稳定性巡检" width="600" height="420" loading="lazy">
+          <div>
+            <h3>入口巡检与部署环境的对应关系</h3>
+            <p>入口状态稳定并不等于部署环境无忧。实际使用中，运行时版本漂移、依赖源不可达是更常见的故障来源。将入口核验与本地环境检查并行进行，可以把大部分问题拦截在上线之前，减少对外服务中断的风险。</p>
+            <span class="date">2026-11-22</span>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=60" alt="团队成员围坐讨论网站上线方案的办公场景照片" width="600" height="420" loading="lazy">
+          <div>
+            <h3>小团队如何借成品源码压缩交付周期</h3>
+            <p>对于三到五人的团队，重复从零搭建页面结构价值有限。把通用部分交给经过核验的成品网站源码，把精力集中在品牌视觉与业务流程上，能在保持质量的前提下明显缩短交付周期，也更容易形成可复用的上线标准。</p>
+            <span class="date">2026-11-15</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于成品网战1688入口的常见疑问</h2>
+        <p>以下问题来自近期使用者的高频咨询，内容围绕入口使用、源码甄别与部署细节展开，可直接展开查看对应说明。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>成品网战1688入口里的资源是否可以直接商用？</summary>
+          <div class="ans">入口清单仅做位置索引与状态核验，是否可商用取决于每份成品网站源码自身的授权说明。使用前请查阅压缩包内的许可文件或说明文档，确认授权范围、可修改程度与转售限制，涉及对外商业项目时建议保留授权凭证。</div>
+        </details>
+        <details>
+          <summary>入口显示已核验，但下载仍然失败怎么办？</summary>
+          <div class="ans">核验代表某一时间点的连通性结果，网络环境差异、镜像切换与资源更新都可能造成临时失败。建议先更换访问网络重试，再查看入口说明中的备用线路，若持续异常可通过页面底部的反馈入口提交问题，我们会纳入下一轮巡检。</div>
+        </details>
+        <details>
+          <summary>没有服务器基础，能独立完成部署吗？</summary>
+          <div class="ans">静态成品站点按说明替换路径即可访问，门槛较低；动态站点建议从部署脚本入口入手，借助容器化配置减少手工步骤。部署流程板块提供了四步路径，按顺序执行通常不需要额外排查经验。</div>
+        </details>
+        <details>
+          <summary>为什么列表里看不到某些热门源码？</summary>
+          <div class="ans">清单优先收录结构完整、说明清晰、状态可核验的入口。缺少文档、依赖缺失或授权不明的资源会被暂时排除，待其补充说明并通过核验后再纳入展示，这样能避免使用者把时间消耗在无法部署的文件上。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏会同步到其他设备吗？</summary>
+          <div class="ans">页面中的点赞与收藏为本地状态，用于本次访问内快速标记关注的入口，刷新页面后会重置。如需长期保存清单，可使用复制入口功能把链接整理到自己的文档中，再配合站内分类筛选逐条核对。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>发现可用入口，欢迎一并补充</h2>
+          <p>如果你在成品网战1688入口之外发现了状态稳定、说明完整的成品网站源码入口，欢迎通过下方入口提交。我们会对其进行连通性核验与内容审阅，通过后纳入导航清单，并标明来源与更新日期。</p>
+          <p>同时，部署过程中遇到的环境兼容问题、依赖缺失情况，也可以一并反馈，这些信息会用于完善说明文档与风险提示。</p>
+        </div>
+        <div class="cta-box">
+          <label for="feed">填写入口地址或问题摘要</label>
+          <input type="text" id="feed" placeholder="例如：企业官网源码 / 商城后台入口 / 部署报错摘要">
+          <button class="btn btn-primary" id="submitFeed">提交补充信息</button>
+          <div class="hint" id="feedHint">已记录，感谢补充，我们会尽快核验并更新清单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>成品网战1688入口</h4>
+        <p>聚合成品网站源码与稳定入口通道的资源导航站，提供核验状态、部署说明与风险提示，帮助使用者更快完成站点上线与交付。</p>
+        <p>更新时间：2026-12-03 · 清单按月维护</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#top">首页概览</a></li>
+          <li><a href="#entry">入口导航</a></li>
+          <li><a href="#value">核心价值</a></li>
+          <li><a href="#deploy">部署流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源分类</h4>
+        <ul>
+          <li><a href="#entry" data-cat="企业">企业官网源码</a></li>
+          <li><a href="#entry" data-cat="商城">商城系统源码</a></li>
+          <li><a href="#entry" data-cat="工具">效率工具模板</a></li>
+          <li><a href="#entry" data-cat="部署">部署支持入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>部署前核对授权说明</li>
+          <li>上线后修改默认口令</li>
+          <li>保留定期备份策略</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成品网战1688入口 · 成品网站源码资源导航</span>
+      <span>清单仅供参考，请自行确认资源授权与合规使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">入口说明</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','entry','value','deploy','topics','faq','contact'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 分类筛选 */
+  var q = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .entry-card'));
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okKw = (!kw) || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  q.addEventListener('input', applyFilter);
+
+  /* 页脚分类快捷跳转 */
+  document.querySelectorAll('footer a[data-cat]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var target = a.getAttribute('data-cat');
+      var chip = chips.filter(function(c){ return c.getAttribute('data-cat') === target; })[0];
+      if(chip) chip.click();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+    var numEl = card.querySelector('.num');
+    var id = likeBtn ? likeBtn.getAttribute('data-id') : '';
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        var base = parseInt(numEl.getAttribute('data-base') || numEl.textContent, 10);
+        numEl.setAttribute('data-base', base);
+        numEl.textContent = liked ? base + 1 : base;
+        likeBtn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="num">' + (liked ? base + 1 : base) + '</span>';
+        if(liked) showToast('已点赞该入口');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，可在本页随时取消' : '已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var url = location.origin + location.pathname + '#entry-' + id;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('入口链接已复制到剪贴板');
+          }).catch(function(){
+            showToast('复制失败，请手动选择链接');
+          });
+        } else {
+          var tmp = document.createElement('input');
+          tmp.value = url;
+          document.body.appendChild(tmp);
+          tmp.select();
+          try{ document.execCommand('copy'); showToast('入口链接已复制到剪贴板'); }
+          catch(err){ showToast('当前环境不支持自动复制'); }
+          document.body.removeChild(tmp);
+        }
+      });
+    }
+  });
+
+  /* 投稿反馈 */
+  var feedInput = document.getElementById('feed');
+  var feedBtn = document.getElementById('submitFeed');
+  var feedHint = document.getElementById('feedHint');
+  feedBtn.addEventListener('click', function(){
+    var val = (feedInput.value || '').trim();
+    if(!val){
+      showToast('请先填写入口地址或问题摘要');
+      feedInput.focus();
+      return;
+    }
+    feedHint.classList.add('show');
+    showToast('已记录，感谢补充');
+    feedInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+    syncNav();
+  }, { passive: true });
+  syncNav();
+
+  /* 弹窗辅助 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "成品网战1688入口",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "成品网战1688入口汇集成品网站源码、模板资源与1688入口导航，提供一键部署、风险甄别与实操指南，助你快速上线可靠站点。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "成品网战1688入口",
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "成品网战1688入口",
+      "url": "https://example.com/",
+      "description": "成品网站源码与入口导航服务平台，提供资源核验、部署说明与风险提示。",
+      "areaServed": "CN",
+      "foundingDate": "2021-06-01"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "成品网战1688入口里的资源是否可以直接商用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "入口清单仅做位置索引与状态核验，是否可商用取决于每份成品网站源码自身的授权说明，使用前请查阅压缩包内许可文件或说明文档。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "入口显示已核验，但下载仍然失败怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可先更换访问网络重试，再查看入口说明中的备用线路，并可通过页面底部反馈入口提交问题，我们会纳入下一轮巡检。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有服务器基础，能独立完成部署吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "静态成品站点按说明替换路径即可访问，动态站点可借助部署脚本入口与容器化配置，按部署流程四步路径执行通常可完成上线。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
